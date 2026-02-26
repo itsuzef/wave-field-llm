@@ -9,7 +9,7 @@
 
 ## Model Configurations
 
-| Field LLM | Standard Transformer |
+| | Field LLM | Standard Transformer |
 |---|---|---|
 | Architecture | Causal Field Attention (FFT convolution) | PyTorch TransformerEncoder (self-attention) |
 | Attention Complexity | **O(n)** | **O(n^2)** |
